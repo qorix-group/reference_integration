@@ -19,6 +19,12 @@ exports_files([
     "dlt_generator.json",
     "platform_info_consumer.json",
     "lifecycle_run_target_recovery_lm_config.json",
+    "com_acl_provider.json",
+    "com_acl_consumer_allowed.json",
+    "com_acl_consumer_denied.json",
+    "com_tracing_mw_com_config.json",
+    "com_tracing_filter_config.json",
+    "com_tutorial_logging.json",
 ])
 
 serialize_buffer(
