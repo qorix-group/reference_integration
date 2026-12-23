@@ -12751,7 +12751,7 @@
           "FILE:@@//bazel_common/score_python.MODULE.bazel b2f5e72b0fab6984aa2390b3afc85ededdb46c6881de536127bb2492c353b0ff",
           "FILE:@@//bazel_common/score_modules_tooling.MODULE.bazel bcec4e6ff2ec7184d6515db29dba43f0109b152f7bad6c4b1c0ffc30170d48ca",
           "FILE:@@//bazel_common/score_modules_target_sw.MODULE.bazel 8beb6c3e8160d0d452184b685b941a2cc6e39595454585c383e250ff7862b09f",
-          "FILE:@@//bazel_common/score_images.MODULE.bazel 7f166336b58a3bf9943d9b0ed7e9b71ec8980c1001f1f66aa15d07fbb4503aa7",
+          "FILE:@@//bazel_common/score_images.MODULE.bazel 2d12cd7da1b08e44add507482dad97940c49236de64f2eace1b6de47c2f9d6ea",
           "FILE:@@//bazel_common/score_test_artifact_versions.MODULE.bazel 1271907e113f7d05060a24ee5105465daa9c304aebfada28f346210aac0ec33d",
           "FILE:@@//bazel_common/score_sbom.MODULE.bazel f1adef9f150c45e1b6cf992cc1d20ac0b2c40a97377fde93949edfaf05d9ef33",
           "FILE:@@score_sbom+//MODULE.bazel ff2d05391eeb8fdb5a9825ebc8c25d852a25e870b374c5a2c1ce96e3666fcf17"
